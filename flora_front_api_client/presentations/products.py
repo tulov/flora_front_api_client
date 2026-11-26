@@ -19,6 +19,12 @@ class Price:
 
 
 @dataclass
+class PriceRange:
+    min: Decimal
+    max: Decimal
+
+
+@dataclass
 class RangePrice:
     start: int
     end: int
@@ -229,6 +235,7 @@ class FeaturedProduct(BaseDataclass):
 @dataclass
 class FeaturedProductsResponse(PagedResponse):
     visible_tags: list[TagsWithParents] | None = field(default_factory=list)
+    price_range: PriceRange | None = field(default=None)
     result: list[FeaturedProduct] = field(
         default_factory=list, metadata={"required": True}
     )

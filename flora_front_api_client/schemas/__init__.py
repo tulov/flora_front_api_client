@@ -66,6 +66,9 @@ from .cities import CitiesResponseSchema, CityResponseSchema, SearchCitiesRespon
 from .countries import SearchCountriesResponseSchema, CountriesResponseSchema
 
 from .menu import MenuResponseSchema, MenuRequestSchema, MenuQuerystringSchema
+from .mobile_quick_nav import (
+    MobileQuickNavResponseSchema, MobileQuickNavQuerystringSchema,
+)
 from .slider import (
     SliderResponseSchema,
     SliderItemRequestSchema,
@@ -129,6 +132,8 @@ __all__ = (
     MenuResponseSchema,
     MenuRequestSchema,
     MenuQuerystringSchema,
+    MobileQuickNavResponseSchema,
+    MobileQuickNavQuerystringSchema,
     SliderResponseSchema,
     SliderItemRequestSchema,
     SliderItemResponseSchema,

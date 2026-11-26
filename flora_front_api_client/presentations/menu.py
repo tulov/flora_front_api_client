@@ -20,6 +20,9 @@ class MenuItemBase(BaseDataclass):
     name_en: str | None = field(
         default=None, metadata={"validate": Length(max=100)}
     )
+    link_en: str | None = field(
+        default=None, metadata={"validate": Length(max=250)}
+    )
 
 
 @dataclass

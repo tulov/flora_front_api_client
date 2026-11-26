@@ -12,6 +12,7 @@ from flora_front_api_client.namespaces import (
     ProductsNamespace,
     CitiesNamespace,
     MenuNamespace,
+    MobileQuickNavNamespace,
     SliderItemsNamespace,
     OrdersNamespace,
     PromoCodesNamespace,
@@ -44,6 +45,7 @@ class FloraApiClient:
     cities: CitiesNamespace
     countries: CountriesNamespace
     menu: MenuNamespace
+    mobile_quick_nav: MobileQuickNavNamespace
     slider_items: SliderItemsNamespace
     orders: OrdersNamespace
     promos: PromoCodesNamespace
