@@ -69,6 +69,9 @@ from .menu import MenuResponseSchema, MenuRequestSchema, MenuQuerystringSchema
 from .mobile_quick_nav import (
     MobileQuickNavResponseSchema, MobileQuickNavQuerystringSchema,
 )
+from .top_bouquets import (
+    TopBouquetsResponseSchema, TopBouquetsQuerystringSchema,
+)
 from .slider import (
     SliderResponseSchema,
     SliderItemRequestSchema,
@@ -134,6 +137,8 @@ __all__ = (
     MenuQuerystringSchema,
     MobileQuickNavResponseSchema,
     MobileQuickNavQuerystringSchema,
+    TopBouquetsResponseSchema,
+    TopBouquetsQuerystringSchema,
     SliderResponseSchema,
     SliderItemRequestSchema,
     SliderItemResponseSchema,

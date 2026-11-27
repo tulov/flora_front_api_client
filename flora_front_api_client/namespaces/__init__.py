@@ -10,6 +10,7 @@ from .products import ProductsNamespace
 from .cities import CitiesNamespace
 from .menu import MenuNamespace
 from .mobile_quick_nav import MobileQuickNavNamespace
+from .top_bouquets import TopBouquetsNamespace
 from .slider import SliderItemsNamespace
 from .orders import OrdersNamespace
 from .promo_codes import PromoCodesNamespace
@@ -38,6 +39,7 @@ NAMESPACES = {
     "countries": CountriesNamespace,
     "menu": MenuNamespace,
     "mobile_quick_nav": MobileQuickNavNamespace,
+    "top_bouquets": TopBouquetsNamespace,
     "slider_items": SliderItemsNamespace,
     "orders": OrdersNamespace,
     "promos": PromoCodesNamespace,
