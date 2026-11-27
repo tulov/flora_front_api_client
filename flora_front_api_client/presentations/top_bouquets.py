@@ -19,4 +19,4 @@ class TopBouquetsResponse(SuccessResponse):
 
 @dataclass
 class TopBouquetsQuerystring(BaseDataclass):
-    city_id: int = field(metadata={"strict": True})
+    city_id: int = field()
